@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Java",
+    "category": "Language"
+  },
+  {
+    "name": "Python",
+    "category": "Language"
+  },
+  {
+    "name": "TypeScript",
+    "category": "Language"
+  },
+  {
+    "name": "SQL",
+    "category": "Language"
+  },
+  {
+    "name": "Spring Boot",
+    "category": "Framework"
+  },
+  {
+    "name": "Spring Cloud",
+    "category": "Framework"
+  },
+  {
+    "name": "Spring Batch",
+    "category": "Framework"
+  },
+  {
+    "name": "Resilience4j",
+    "category": "Framework"
+  },
+  {
+    "name": "React / Next.js",
+    "category": "Framework"
+  },
+  {
+    "name": "Flutter",
+    "category": "Framework"
+  },
+  {
+    "name": "Backend Systems",
+    "category": "Domain"
+  },
+  {
+    "name": "Microservices",
+    "category": "Domain"
+  },
+  {
+    "name": "Event-Driven Architecture",
+    "category": "Domain"
+  },
+  {
+    "name": "System Design",
+    "category": "Domain"
+  },
+  {
+    "name": "Machine Learning",
+    "category": "Domain"
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "Infrastructure"
+  },
+  {
+    "name": "MySQL",
+    "category": "Infrastructure"
+  },
+  {
+    "name": "Redis",
+    "category": "Infrastructure"
+  },
+  {
+    "name": "RabbitMQ / Kafka",
+    "category": "Infrastructure"
+  },
+  {
+    "name": "Docker & Jenkins",
+    "category": "Infrastructure"
+  },
+  {
+    "name": "Kubernetes / GCP",
+    "category": "Infrastructure"
+  }
+]

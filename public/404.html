@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Sushant Raj | Systems, Signals &amp; Decisions</title>
+    <script type="text/javascript">
+      // Single Page Apps for GitHub Pages (https://github.com/rafgraph/spa-github-pages)
+      // Preserves deep-link routes like /PortFolio_web/projects/<id> across 404 redirects.
+      (function () {
+        var l = window.location;
+        var pathSegmentsToKeep =
+          l.pathname.indexOf('/PortFolio_web/') === 0 || l.pathname === '/PortFolio_web'
+            ? 1
+            : 0;
+        l.replace(
+          l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+          l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+          l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+          (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          l.hash
+        );
+      }());
+    </script>
+  </head>
+  <body></body>
+</html>

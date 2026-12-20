@@ -1,0 +1,19 @@
+{
+  "name": "Sushant Raj",
+  "title": "Systems, Signals & Decisions",
+  "headline": "Engineering backend systems for reliability at scale.",
+  "subtext": "I design and build production-grade backend services, distributed workflows, and data-driven applications with a focus on performance, fault tolerance, and system reliability.",
+  "bio": [
+    "I am a backend-first engineer who looks at software through the lens of Systems, Signals, and Decisions.",
+    "Real-world data is noisy. Events are asynchronous. Networks are unreliable. My work focuses on building architectures that acknowledge these constraints rather than wishing them away.",
+    "From parsing ambiguous SMS signals to architecting event-driven financial systems, I obsess over correctness, trade-offs, and the 'why' behind every engineering decision.",
+    "My background in Java, Spring Boot, and machine learning allows me to bridge the gap between deterministic logic and probabilistic real-world inputs."
+  ],
+  "socials": {
+    "github": "https://github.com/Sushant0999",
+    "linkedin": "https://www.linkedin.com/in/sushant0999",
+    "medium": "https://medium.com/@sushant0999",
+    "email": "sushantr3999@gmail.com",
+    "resume": "https://drive.google.com/file/d/1QnGcLyGMLXwrXh02zALD2tta1R3XOrrl/view?usp=sharing"
+  }
+}

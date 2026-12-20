@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bgGrad" cx="50%" cy="0%" r="90%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="20%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="80%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <!-- Deep Slate Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#cyanGlow)"/>
+  <rect width="1200" height="630" fill="url(#purpleGlow)"/>
+
+  <!-- Outer Glass Frame -->
+  <rect x="60" y="50" width="1080" height="530" rx="28" fill="#0f172a" fill-opacity="0.6" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Top Status Bar -->
+  <g transform="translate(100, 95)">
+    <circle cx="10" cy="10" r="6" fill="#10b981"/>
+    <circle cx="10" cy="10" r="10" fill="#10b981" fill-opacity="0.3"/>
+    <text x="32" y="15" fill="#34d399" font-family="monospace, monospace" font-size="14" font-weight="bold" letter-spacing="3">SYSTEMS · SIGNALS · DECISIONS</text>
+    <text x="960" y="15" text-anchor="end" fill="#64748b" font-family="monospace, monospace" font-size="13">PORTFOLIO &amp; ARCHITECTURES</text>
+  </g>
+
+  <!-- Main Headline -->
+  <g transform="translate(100, 220)">
+    <text x="0" y="0" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">
+      Sushant <tspan fill="url(#textGrad)">Raj</tspan>
+    </text>
+    <text x="0" y="55" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="400">
+      Backend-First Distributed Systems &amp; Intelligent Applications
+    </text>
+    <text x="0" y="95" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="300">
+      Turning raw asynchronous signals into reliable, privacy-aware engineering decisions.
+    </text>
+  </g>
+
+  <!-- Tech Pillar Badges -->
+  <g transform="translate(100, 410)">
+    <!-- Spring Boot -->
+    <rect x="0" y="0" width="145" height="44" rx="22" fill="#86efac" fill-opacity="0.1" stroke="#86efac" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="72" y="27" text-anchor="middle" fill="#86efac" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">🍃 Spring Boot</text>
+
+    <!-- Kafka -->
+    <rect x="160" y="0" width="115" height="44" rx="22" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="217" y="27" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">⚡ Kafka</text>
+
+    <!-- gRPC -->
+    <rect x="290" y="0" width="110" height="44" rx="22" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="345" y="27" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">🔌 gRPC</text>
+
+    <!-- Java -->
+    <rect x="415" y="0" width="105" height="44" rx="22" fill="#f59e0b" fill-opacity="0.1" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="467" y="27" text-anchor="middle" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">☕ Java</text>
+
+    <!-- PostgreSQL -->
+    <rect x="535" y="0" width="150" height="44" rx="22" fill="#93c5fd" fill-opacity="0.1" stroke="#93c5fd" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="610" y="27" text-anchor="middle" fill="#93c5fd" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">🐘 PostgreSQL</text>
+
+    <!-- Machine Learning -->
+    <rect x="700" y="0" width="185" height="44" rx="22" fill="#c084fc" fill-opacity="0.1" stroke="#c084fc" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="792" y="27" text-anchor="middle" fill="#c084fc" font-family="system-ui, sans-serif" font-size="15" font-weight="bold">🧠 Machine Learning</text>
+  </g>
+
+  <!-- Footer Row -->
+  <g transform="translate(100, 520)">
+    <text x="0" y="0" fill="#38bdf8" font-family="monospace, monospace" font-size="15" font-weight="bold">github.com/Sushant0999</text>
+    <text x="960" y="0" text-anchor="end" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Built with Next.js &amp; Tailwind CSS</text>
+  </g>
+</svg>

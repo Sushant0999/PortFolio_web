@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ldt-technology",
+    "company": "LDT Technology",
+    "role": "Java Developer",
+    "period": "Jul 2026 – Sep 2026",
+    "duration": "3 mos",
+    "employmentType": "Full-time",
+    "summary": "Engineered fault-tolerant fintech escrow backend services, bank API integrations, and resilient transaction flows."
+  },
+  {
+    "id": "netsmartz-se",
+    "company": "Netsmartz IT Solutions Pvt. Ltd.",
+    "role": "Software Engineer",
+    "period": "Sep 2025 – Apr 2026",
+    "duration": "8 mos",
+    "employmentType": "Full-time",
+    "summary": "Owned Spring Cloud microservices, enterprise workflow automation, SQL performance tuning, and CI/CD release automation."
+  },
+  {
+    "id": "netsmartz-jse",
+    "company": "Netsmartz IT Solutions Pvt. Ltd.",
+    "role": "Junior Software Engineer",
+    "period": "Aug 2023 – Aug 2025",
+    "duration": "2 yrs 1 mo",
+    "employmentType": "Full-time",
+    "summary": "Built workforce management backend services, compliance automations, and Spring Batch reporting pipelines."
+  },
+  {
+    "id": "netsmartz-intern",
+    "company": "Netsmartz Academy",
+    "role": "Software Engineer Intern",
+    "period": "Jan 2023 – Aug 2023",
+    "duration": "8 mos",
+    "employmentType": "Internship",
+    "summary": "Completed intensive Java & Spring ecosystem engineering training and shipped full-stack database applications."
+  }
+]
